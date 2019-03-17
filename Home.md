@@ -4,7 +4,7 @@ The similarity between features can be assessed with either cosine similarity or
 
 ## Commentary
 
-TODO
+An in-depth commentary is provided [here](Commentary).
 
 ## Results
 
