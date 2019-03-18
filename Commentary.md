@@ -51,7 +51,7 @@ Here are close matches of game banners, typically if there is a sequel or a rema
 ---
 ![Neverwinter](https://i.imgur.com/8Z4jVzt.png)
 ---
-- Title to the right, character to the left:
+-   Title to the right, character to the left, framed below the chest, with the head bent, wearing a suit, with a visible elbow bent:
 ![Hitman](https://i.imgur.com/YIqHVdw.jpg)
 -   Title in the middle, at the bottom, character in the middle:
 ![PUBG](https://i.imgur.com/3XfIOnI.jpg)
@@ -59,7 +59,7 @@ Here are close matches of game banners, typically if there is a sequel or a rema
 ![Dirty Bomb](https://i.imgur.com/jqOCqWG.png)
 -   Title in the middle, at the top, several characters in the middle, at the bottom:
 ![TF2](https://i.imgur.com/c2Qwzv7.png)
-- Title to the right, two characters (large to the left, smaller at the bottom):
+-   Title to the right, two characters (large to the left, smaller at the bottom):
 ![Half-Life 2](https://i.imgur.com/E8pMDNt.png)
 -   Large title on a uniform background:
 ![Unturned](https://i.imgur.com/PmiW7NR.png)
@@ -69,15 +69,15 @@ Here are close matches of game banners, typically if there is a sequel or a rema
 ![Portal](https://i.imgur.com/otQ1gCx.png)
 ---
 ![Ricochet](https://i.imgur.com/VKlZHLR.png)
-- Grid:
+-   Grid:
 ![GTA 5](https://i.imgur.com/WHaokEY.png)
-- Title in the bottom left:
+-   Title in the bottom left:
 ![Borderlands](https://i.imgur.com/jc90wO5.png)
 ---
 ![Hunter](https://i.imgur.com/SP3iiGn.png)
-- Title on two lines in the middle, with a large logo to its left:
+-   Title on two lines in the middle, with a large logo to its left:
 ![Rocket League](https://i.imgur.com/021FqnC.png)
-- Strip at the bottom:
+-   Strip at the bottom:
 ![SMITE](https://i.imgur.com/VilsiGl.png)
 
 NB: For Portal, the first two banners are identical but tied to different entries ("appIDs") in the store database.
@@ -95,12 +95,17 @@ This is visible with two aspects:
 
 Top: cosine similarity. Bottom: Minkowski distance.
 
+-   No character ; title in large capital letters, written in white, in the middle ; blue-toned background:
 ![Let it die cosine](https://i.imgur.com/jTtrNW3.png) ![Let it die distance](https://i.imgur.com/aFeGvRo.png)
 ---
+-   Title in the middle, written in yellow with a blue jot in the middle and on the "i"  ; character to the right, showing his back, with a sword ; fire in the sky at the top right:
+The fire in the top right is visible for Slay the Spire, Runeshards, Monkey Island and Blood Harvest 3. The blue jot is visible for Slay the Spire, Runeshards, and Trine 2 (moon light on the cloud, butterfly).
 ![Slay the Spire cosine](https://i.imgur.com/ejGO1oJ.png) ![Slay the Spire distance](https://i.imgur.com/81QAgWK.png)
 ---
+-   Title to the left ; character with red color to the right ; blue item to the left:
 ![Celeste cosine](https://i.imgur.com/wCg61OK.png) ![Celeste distance](https://i.imgur.com/AkNdv65.png)
 ---
+-   Title to the right, on several lines with a horizontal separator ; character to the left ; two jots of light to the left and in the middle at the top ; dark background:
 ![Elder Scrolls Legends cosine](https://i.imgur.com/wlb8nvG.png) ![Elder Scrolls Legends distance](https://i.imgur.com/gbGUTk8.png)
 
 ### Overall tone
