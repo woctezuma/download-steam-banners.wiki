@@ -59,7 +59,7 @@ Here are close matches of game banners, typically if there is a sequel or a rema
 ![Dirty Bomb](https://i.imgur.com/jqOCqWG.png)
 -   Title in the middle, at the top, several characters in the middle, at the bottom:
 ![TF2](https://i.imgur.com/c2Qwzv7.png)
--   Title to the right, two characters (large to the left, smaller at the bottom):
+-   Title to the right, two characters (one larger to the left, another smaller at the bottom):
 ![Half-Life 2](https://i.imgur.com/E8pMDNt.png)
 -   Large title on a uniform background:
 ![Unturned](https://i.imgur.com/PmiW7NR.png)
@@ -88,7 +88,7 @@ However, as mentioned [in this StackOverflow post](https://stackoverflow.com/a/2
 -   cosine similarity takes into account the angle between feature vectors, 
 -   Minkowski distance takes into account both the angle and the magnitue of feature vectors.
 This is visible with two aspects:
-1.   with Minkowski distance, there seems to be more consistency in overall banner color and tone, notably with respects to banner background. This could be due to the fact that, among feature vectors with similar direction, Minkowski distance favors feature vectors with similar norm.
+1.   with Minkowski distance, there might be more consistency in overall banner color and tone, notably with respects to banner background. This could be due to the fact that, among feature vectors with similar direction, Minkowski distance favors feature vectors with similar norm.
 2.   with Minkowski distance, there are cases for which the retrieved banners are almost completely black. This should be due to the fact that, if the query has a norm close to zero, then other feature vectors with almost zero norm can be deemed as close, even though they do not have the same direction as the query.
 
 ### Layout
@@ -99,7 +99,8 @@ Top: cosine similarity. Bottom: Minkowski distance.
 ![Let it die cosine](https://i.imgur.com/jTtrNW3.png) ![Let it die distance](https://i.imgur.com/aFeGvRo.png)
 ---
 -   Title in the middle, written in yellow with a blue jot in the middle and on the "i"  ; character to the right, showing his back, with a sword ; fire in the sky at the top right:
-The fire in the top right is visible for Slay the Spire, Runeshards, Monkey Island and Blood Harvest 3. The blue jot is visible for Slay the Spire, Runeshards, and Trine 2 (moon light on the cloud, butterfly).
+
+The fire in the top right is visible for Slay the Spire, Runeshards, Monkey Island and Blood Harvest 3. The blue jot is visible for Slay the Spire, Runeshards, and Trine 2 (moon light on the cloud, butterfly on the digit 2).
 ![Slay the Spire cosine](https://i.imgur.com/ejGO1oJ.png) ![Slay the Spire distance](https://i.imgur.com/81QAgWK.png)
 ---
 -   Title to the left ; character with red color to the right ; blue item to the left:
@@ -163,9 +164,9 @@ Indeed, results obtained wih pooling show less sensitivity to banner layout. For
 
 In some cases, e.g. with Portal 2, it seems that the feature matching is more robust to slight image changes (brightness, contrast) with pooling. In other cases, e.g. with Skyrim, the feature matching appears less robust to scaling.
 
-Overall, it seems that pooling allows to:
--   give more importance to content compared to layout,
--   lead to more varied results.
+Overall, it seems that pooling:
+-   allows to give more importance to content compared to layout,
+-   leads to more varied results.
 
 ## Robustness
 
@@ -179,8 +180,10 @@ More robustness:
 #### Max pooling
 
 Less robustness:
+Top: no pooling. Bottom: max pooling.
 ![Amnesia no pooling](https://i.imgur.com/H3Bn2Wl.png) ![Amnesia max pooling](https://i.imgur.com/cLJI837.png)
 ---
+Top: no pooling. Bottom: max pooling.
 ![Bioshock no pooling](https://i.imgur.com/fiMLo0s.png) ![Bioshock max pooling](https://i.imgur.com/tOOE30N.png)
 
 ### Minkowski distance
@@ -199,34 +202,48 @@ Less robustness:
 ### Cosine similarity
 
 #### Average pooling
+
+Grid:
 ![GTA 5](https://i.imgur.com/6b0Ys8v.png)
 ---
+Character with similar guns:
 ![Loadout](https://i.imgur.com/igzE4gz.png)
 ---
+Green tone and word "Dead":
 ![Left 4 Dead](https://i.imgur.com/03zdiC7.png)
 ---
+Capitalist and Scrooge McDuck:
 ![Adventure Capitalist](https://i.imgur.com/WwgCg7y.png)
 ---
+Three characters:
 ![Day of Defeat](https://i.imgur.com/rttlPWx.png)
 ---
+Both Hitman games:
 ![Hitman](https://i.imgur.com/zN93X2n.png)
 ---
+Animals in front of a landscape:
 ![Hunter](https://i.imgur.com/IQF4aXB.jpg)
 
 #### Max pooling
+War planes:
 ![War thunder](https://i.imgur.com/pCAPPsx.png)
 ---
+Blue headlights of the truck:
 ![EuroTruck](https://i.imgur.com/TTyaPcB.png)
 ---
+ARK games:
 ![ARK](https://i.imgur.com/0LL9nUp.png)
 ---
+Deer:
 ![Hunter](https://i.imgur.com/OxSeprb.png)
 ---
+Capital:
 ![Adventure Capitalist](https://i.imgur.com/psh3yxq.png)
 
 ### Minkowski distance
 
 #### Average pooling
+War planes:
 ![War thunder](https://i.imgur.com/isWIltZ.png)
 
 Blurry orange background:
