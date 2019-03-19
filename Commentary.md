@@ -361,53 +361,53 @@ Capital:
 
 War planes:
 
-![War thunder average pooling](img/isWIltZ.png)
+![War thunder average pooling](img/A6wFsck.jpg)
 
 Blurry orange background:
 
-![Witcher 2 average pooling](img/zR3ShNm.png)
+![Witcher 2 average pooling](img/3fVjYS9.jpg)
 
 Smoke effect:
 Top: no pooling. Bottom: average pooling.
 
-![CS no pooling](img/DuWx25y.png)
+![CS no pooling](img/3evsE7C.png)
 ---
-![CS average pooling](img/dBAQwZp.png)
+![CS average pooling](img/xwmjeDU.png)
 
 Top: no pooling. Bottom: average pooling.
 
-![Witcher 3 no pooling](img/zHOX18T.png)
+![Witcher 3 no pooling](img/1xahsBT.jpg)
 ---
-![Witcher 3 average pooling](img/OiZwiUi.png)
+![Witcher 3 average pooling](img/FdEywA3.jpg)
 
 #### Max pooling
 
-![Witcher 2 max pooling](img/3JZwuqZ.png)
+![Witcher 2 max pooling](img/rSmqCXf.jpg)
 ---
-![CS max pooling](img/w4XbW8p.png)
+![CS max pooling](img/7MaoWAg.jpg)
 ---
-![Witcher 3 max pooling](img/oEEHhQd.png)
+![Witcher 3 max pooling](img/P1hyl6n.jpg)
 
 Good matches
 
-![ARK Survival](img/6kbIqsN.png)
+![ARK Survival](img/YrKKRth.png)
 ---
-![ARK](img/yGNzMXB.png)
+![ARK](img/apV9axX.png)
 ---
-![Hitman](img/BKafdhv.png)
+![Hitman](img/jgSwpHC.png)
 
 Buildings:
 
-![Cities Skylines](img/apBySie.png)
+![Cities Skylines](img/1dazB07.png)
 
 Cars:
 
-![Wallpaper Engine](img/IYnY4zI.png)
+![Wallpaper Engine](img/ekCGHqD.jpg)
 
 Grid:
 
-![GTA 5](img/gHoIGj5.jpg)
+![GTA 5](img/Bc8rD5W.jpg)
 
-Smoke / clouds:
+Smoke / clouds / grotto:
 
-![Skyrim](img/590x0ek.png)
+![Skyrim](img/c4WZNqT.jpg)
