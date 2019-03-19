@@ -337,6 +337,8 @@ Cars:
 
 War planes:
 
+Caveat: for this game query, the banner is randomized, once with a tank, once with a war plane.
+
 ![War thunder](img/pCAPPsx.png)
 
 Blue headlights of the truck:
