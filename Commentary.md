@@ -234,7 +234,7 @@ Character with similar guns:
 Green tone and word "Dead":
 ![Left 4 Dead](img/bWkIGP2.png)
 ---
-Capitalist and Scrooge McDuck:
+Capitalist and Scrooge McDuck, both with a top hat:
 ![Adventure Capitalist](img/vFf9GUj.png)
 ---
 Three characters:
@@ -245,6 +245,9 @@ Both Hitman games:
 ---
 Animals in front of a landscape with a cloudy background:
 ![Hunter](img/cJQGCGp.jpg)
+---
+Cars:
+![Wallpaper Engine](img/UIyah2F.jpg)
 
 #### Max pooling
 
