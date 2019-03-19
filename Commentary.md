@@ -129,6 +129,7 @@ The fire in the top right is visible for Slay the Spire, Runeshards, Monkey Isla
 ![Slay the Spire distance](img/81QAgWK.png)
 
 -   Title to the left ; character with red color to the right ; blue item to the left:
+
 ![Celeste cosine](img/wCg61OK.png)
 ---
 ![Celeste distance](img/AkNdv65.png)
