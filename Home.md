@@ -5,6 +5,9 @@ The similarity between features can be assessed with either cosine similarity or
 ## Commentary
 
 An in-depth commentary is provided [here](Commentary).
+Overall, I would suggest to match features with:
+-   cosine similarity, to avoid having to deal with weird matches of feature vectors with a norm close to zero,
+-   either concatenation or average pooling of features: with concatenation, the banner layout greatly constrains the matching.
 
 ## Results
 
