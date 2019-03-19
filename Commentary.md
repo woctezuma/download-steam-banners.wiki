@@ -12,7 +12,7 @@ Here are close matches of game banners, typically if there is a sequel or a rema
 
 ![Half-Life](https://i.imgur.com/QbKMFGq.png)
 ---
-![PAYDAY](https://i.imgur.com/RiiLfap.png)
+![PAYDAY](https://i.imgur.com/a3pHr0s.png)
 ---
 ![Robocraft](https://i.imgur.com/pwWu0xX.png)
 ---
@@ -45,40 +45,40 @@ Here are close matches of game banners, typically if there is a sequel or a rema
 ## Layout
 
 -   Title to the left, character to the right:
-![Dota 2](https://i.imgur.com/Qrqbckq.png)
+![Dota 2](https://i.imgur.com/SIEcGtv.jpg)
 ---
-![Abe](https://i.imgur.com/Wv2Fxaw.png)
+![Abe](https://i.imgur.com/ZZDRqP3.jpg)
 ---
 ![Neverwinter](https://i.imgur.com/8Z4jVzt.png)
 ---
 -   Title to the right, character to the left, framed below the chest, with the head bent, wearing a suit, with a visible elbow bent:
-![Hitman](https://i.imgur.com/YIqHVdw.jpg)
+![Hitman](https://i.imgur.com/2nnQKuR.png)
 -   Title in the middle, at the bottom, character in the middle:
-![PUBG](https://i.imgur.com/3XfIOnI.jpg)
+![PUBG](https://i.imgur.com/sAgyFVH.jpg)
 ---
-![Dirty Bomb](https://i.imgur.com/jqOCqWG.png)
+![Dirty Bomb](https://i.imgur.com/8JMBuwt.jpg)
 -   Title in the middle, at the top, several characters in the middle, at the bottom:
-![TF2](https://i.imgur.com/c2Qwzv7.png)
+![TF2](https://i.imgur.com/H8K3odB.jpg)
 -   Title to the right, two characters (one larger to the left, another smaller at the bottom):
 ![Half-Life 2](https://i.imgur.com/E8pMDNt.png)
 -   Large title on a uniform background:
-![Unturned](https://i.imgur.com/PmiW7NR.png)
+![Unturned](https://i.imgur.com/queoG7r.png)
 ---
-![Garry](https://i.imgur.com/ndEhdDV.png)
+![Garry](https://i.imgur.com/TdQHXCE.jpg)
 ---
-![Portal](https://i.imgur.com/otQ1gCx.png)
+![Portal](https://i.imgur.com/pcrCtBn.png)
 ---
-![Ricochet](https://i.imgur.com/VKlZHLR.png)
+![Ricochet](https://i.imgur.com/rVdUHLE.png)
 -   Grid:
-![GTA 5](https://i.imgur.com/WHaokEY.png)
+![GTA 5](https://i.imgur.com/wAvubHI.jpg)
 -   Title in the bottom left:
-![Borderlands](https://i.imgur.com/jc90wO5.png)
+![Borderlands](https://i.imgur.com/h8tEURv.jpg)
 ---
-![Hunter](https://i.imgur.com/SP3iiGn.png)
+![Hunter](https://i.imgur.com/Y3LIV47.png)
 -   Title on two lines in the middle, with a large logo to its left:
-![Rocket League](https://i.imgur.com/021FqnC.png)
+![Rocket League](https://i.imgur.com/hfUPSZV.jpg)
 -   Strip at the bottom:
-![SMITE](https://i.imgur.com/VilsiGl.png)
+![SMITE](https://i.imgur.com/T72hCF3.jpg)
 
 NB: For Portal, the first two banners are identical but tied to different entries ("appIDs") in the store database.
 
@@ -113,46 +113,46 @@ The fire in the top right is visible for Slay the Spire, Runeshards, Monkey Isla
 
 Top: cosine similarity. Bottom: Minkowski distance.
 
-![Warface cosine](https://i.imgur.com/imRadCK.png) ![Warface distance](https://i.imgur.com/FHkDkHW.png)
+![Warface cosine](https://i.imgur.com/NThB6F8.jpg) ![Warface distance](https://i.imgur.com/IeuHpNE.jpg)
 
 ### Black banners
 
 Top: cosine similarity. Bottom: Minkowski distance.
 
-![Half-Life 2 Episode 1 cosine](https://i.imgur.com/O0BTFCz.png) ![Half-Life 2 Episode 1 distance](https://i.imgur.com/JrmAz9d.png)
+![Half-Life 2 Episode 1 cosine](https://i.imgur.com/CW9LN8B.jpg) ![Half-Life 2 Episode 1 distance](https://i.imgur.com/LlrFmHY.png)
 ---
-![Tomb Raider cosine](https://i.imgur.com/RlbX37J.png) ![Tomb Raider distance](https://i.imgur.com/bl9dUN1.png)
+![Tomb Raider cosine](https://i.imgur.com/4GjXFJJ.png) ![Tomb Raider distance](https://i.imgur.com/Y7RRFcY.png)
 ---
-![CoD cosine](https://i.imgur.com/6bc2Whs.png) ![CoD distance](https://i.imgur.com/g4AULJQ.png)
+![CoD cosine](https://i.imgur.com/cCYU7j9.png) ![CoD distance](https://i.imgur.com/KBfuzt8.png)
 
 ### Interesting matches with Minkowski distance
 
-![Dota 2 distance](https://i.imgur.com/ukmNPxb.png)
+![Dota 2 distance](https://i.imgur.com/2OexkY5.png)
 ---
-![Monster Hunter World distance](https://i.imgur.com/CKYYW7N.png)
+![Monster Hunter World distance](https://i.imgur.com/uwIViAH.png)
 ---
-![Half Life 2 Lost Coast](https://i.imgur.com/1sEA0fu.png)
+![Half Life 2 Lost Coast](https://i.imgur.com/QAVpW1H.jpg)
 
 Fire effect in the background, mostly with Minkowski distance
 Top: cosine similarity. Bottom: Minkowski distance.
-![Dead by Deadlight cosine](https://i.imgur.com/yrywusv.png) ![Dead by Deadlight distance](https://i.imgur.com/AYXhWde.png)
+![Dead by Deadlight cosine](https://i.imgur.com/6cI3w0l.jpg) ![Dead by Deadlight distance](https://i.imgur.com/UqU3yJK.jpg)
 
 Shadow puppets, only with Minkowski distance.
 Top: cosine similarity. Bottom: Minkowski distance.
-![Insurgency cosine](https://i.imgur.com/8P7d7ws.png) ![Insurgency distance](https://i.imgur.com/eiKZBWe.png)
+![Insurgency cosine](https://i.imgur.com/6XCdsE8.png) ![Insurgency distance](https://i.imgur.com/lZ07KTA.png)
 
 ### Missed sequel
 
 Top: cosine similarity. Bottom: Minkowski distance.
 
 Amnesia:
-![Amnesia cosine](https://i.imgur.com/9kCC5RQ.png) ![Amnesia distance](https://i.imgur.com/cTlrCGQ.png)
+![Amnesia cosine](https://i.imgur.com/P9kL6wQ.png) ![Amnesia distance](https://i.imgur.com/7PvGvlZ.png)
 
 ### Weird matches
 
 Top: cosine similarity. Bottom: Minkowski distance.
 
-![GTA 4 cosine](https://i.imgur.com/bSEhPsn.png) ![GTA 4 distance](https://i.imgur.com/wRyEFeE.png)
+![GTA 4 cosine](https://i.imgur.com/NHHWFYl.jpg) ![GTA 4 distance](https://i.imgur.com/YBIhfsa.jpg)
 
 # Pooling
 
@@ -174,28 +174,50 @@ Overall, it seems that pooling:
 
 #### Average pooling
 
+Top: no pooling. Bottom: average pooling.
+
 More robustness:
-![Portal 2](https://i.imgur.com/RFQEIbk.png)
+![Portal 2 no pooling](https://i.imgur.com/xiB8MeP.png) ![Portal 2 average pooling](https://i.imgur.com/3dimAqD.png)
+
+Slightly less robustness:
+![Amnesia no pooling](https://i.imgur.com/RZD45Rw.png) ![Amnesia average pooling](https://i.imgur.com/T4Pq9QB.png)
+---
+![Bioshock no pooling](https://i.imgur.com/9CWMX9J.png) ![Bioshock average pooling](https://i.imgur.com/snuJdmf.png)
 
 #### Max pooling
 
+Top: no pooling. Bottom: max pooling.
+
 Less robustness:
-Top: no pooling. Bottom: max pooling.
-![Amnesia no pooling](https://i.imgur.com/H3Bn2Wl.png) ![Amnesia max pooling](https://i.imgur.com/cLJI837.png)
+![Amnesia no pooling](https://i.imgur.com/RZD45Rw.png) ![Amnesia max pooling](https://i.imgur.com/i2kkZDN.png)
 ---
-Top: no pooling. Bottom: max pooling.
-![Bioshock no pooling](https://i.imgur.com/fiMLo0s.png) ![Bioshock max pooling](https://i.imgur.com/tOOE30N.png)
+![Bioshock no pooling](https://i.imgur.com/9CWMX9J.png) ![Bioshock max pooling](https://i.imgur.com/9A1hvOJ.png)
+---
+![Skyrim no pooling](https://i.imgur.com/JCIuIKP.png) ![Skyrim max pooling](https://i.imgur.com/5TOmJxM.png)
 
 ### Minkowski distance
 
-#### Max pooling
+Amnesia and its sequel are not matched.
+
+### Average pooling
+
+Top: no pooling. Bottom: average pooling.
+
+More robustness:
+![Portal 2 no pooling](https://i.imgur.com/klkN4wu.png) ![Portal 2 average pooling](https://i.imgur.com/o4b7XZH.png)
 
 Less robustness:
-![Amnesia](https://i.imgur.com/azrAVEw.png)
+![Bioshock no pooling](https://i.imgur.com/VKnHL8m.png) ![Bioshock average pooling](https://i.imgur.com/LNS83gP.jpg)
+
+#### Max pooling
+
+Top: no pooling. Bottom: max pooling.
+
+Slightly less robustness:
+![Bioshock no pooling](https://i.imgur.com/VKnHL8m.png) ![Bioshock max pooling](https://i.imgur.com/VfKv6PS.jpg)
 ---
-![Bioshock](https://i.imgur.com/O4hT6wu.png)
----
-![Skyrim](https://i.imgur.com/zw6IFqA.png)
+![Skyrim no pooling](https://i.imgur.com/XRQcerF.png) ![Skyrim max pooling](https://i.imgur.com/Q4llJEI.png)
+
 
 ## Interesting matches
 
@@ -204,50 +226,52 @@ Less robustness:
 #### Average pooling
 
 Grid:
-![GTA 5](https://i.imgur.com/6b0Ys8v.png)
+![GTA 5](https://i.imgur.com/dc20v7X.png)
 ---
 Character with similar guns:
-![Loadout](https://i.imgur.com/igzE4gz.png)
+![Loadout](https://i.imgur.com/SURzTAz.png)
 ---
 Green tone and word "Dead":
-![Left 4 Dead](https://i.imgur.com/03zdiC7.png)
+![Left 4 Dead](https://i.imgur.com/bWkIGP2.png)
 ---
 Capitalist and Scrooge McDuck:
-![Adventure Capitalist](https://i.imgur.com/WwgCg7y.png)
+![Adventure Capitalist](https://i.imgur.com/vFf9GUj.png)
 ---
 Three characters:
-![Day of Defeat](https://i.imgur.com/rttlPWx.png)
+![Day of Defeat](https://i.imgur.com/jFHPKop.jpg)
 ---
 Both Hitman games:
-![Hitman](https://i.imgur.com/zN93X2n.png)
+![Hitman](https://i.imgur.com/X7UyHat.png)
 ---
-Animals in front of a landscape:
-![Hunter](https://i.imgur.com/IQF4aXB.jpg)
+Animals in front of a landscape with a cloudy background:
+![Hunter](https://i.imgur.com/cJQGCGp.jpg)
 
 #### Max pooling
+
 War planes:
 ![War thunder](https://i.imgur.com/pCAPPsx.png)
 ---
 Blue headlights of the truck:
-![EuroTruck](https://i.imgur.com/TTyaPcB.png)
+![EuroTruck](https://i.imgur.com/v5W5SoT.png)
 ---
 ARK games:
-![ARK](https://i.imgur.com/0LL9nUp.png)
+![ARK](https://i.imgur.com/WqDzpKI.png)
 ---
 Deer:
-![Hunter](https://i.imgur.com/OxSeprb.png)
+![Hunter](https://i.imgur.com/hYZigKy.png)
 ---
 Capital:
-![Adventure Capitalist](https://i.imgur.com/psh3yxq.png)
+![Adventure Capitalist](https://i.imgur.com/fQWvApl.png)
 
 ### Minkowski distance
 
 #### Average pooling
+
 War planes:
-![War thunder](https://i.imgur.com/isWIltZ.png)
+![War thunder average pooling](https://i.imgur.com/isWIltZ.png)
 
 Blurry orange background:
-![Witcher 2](https://i.imgur.com/zR3ShNm.png)
+![Witcher 2 average pooling](https://i.imgur.com/zR3ShNm.png)
 
 Smoke effect:
 Top: no pooling. Bottom: average pooling.
@@ -258,7 +282,11 @@ Top: no pooling. Bottom: average pooling.
 
 #### Max pooling
 
-![Witcher 3](https://i.imgur.com/oEEHhQd.png)
+![Witcher 2 max pooling](https://i.imgur.com/3JZwuqZ.png)
+---
+![CS max pooling](https://i.imgur.com/w4XbW8p.png)
+---
+![Witcher 3 max pooling](https://i.imgur.com/oEEHhQd.png)
 
 Good matches
 ![ARK Survival](https://i.imgur.com/6kbIqsN.png)
@@ -275,5 +303,3 @@ Grid:
 ![GTA 5](https://i.imgur.com/gHoIGj5.jpg)
 Smoke / clouds:
 ![Skyrim](https://i.imgur.com/590x0ek.png)
----
-![Counter Strike](https://i.imgur.com/sw6H1Rm.png)
