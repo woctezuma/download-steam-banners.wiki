@@ -361,6 +361,8 @@ Capital:
 
 War planes:
 
+Caveat: for this game query, the banner is randomized, once with a tank, once with a war plane.
+
 ![War thunder average pooling](img/A6wFsck.jpg)
 
 Blurry orange background:
