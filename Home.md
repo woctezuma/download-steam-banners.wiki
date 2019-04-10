@@ -1,5 +1,7 @@
 # Results
 
+The linked pages contain a lot of images and might be slow to load depending on your Internet bandwidth.
+
 ## Based on the concatenation of raw features
 
 Results based on the concatenation of raw features from a neural net are shown with:
